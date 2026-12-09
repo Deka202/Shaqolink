@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShaqoLink | Find Your Dream Job</title>
+
+    <meta name="description" content="ShaqoLink connects job seekers, freelancers and employers across Somalia.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">Shaqo<span>Link</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#jobs">Find Jobs</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#jobs" class="post-btn">Explore Jobs</a>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="tagline">YOUR FUTURE STARTS HERE</p>
+
+            <h1>
+                Find Your <span>Dream Job</span>
+                in Somalia
+            </h1>
+
+            <p class="hero-text">
+                Connect with employers, discover opportunities
+                and build your professional future with ShaqoLink.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search jobs or skills..."
+                >
+
+                <button onclick="searchJobs()">Search Jobs</button>
+            </div>
+
+            <p class="small-text">
+                Find opportunities in Somalia and worldwide.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+
+        <h2>Explore Job Categories</h2>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <div class="category-icon">💻</div>
+                <h3>Technology</h3>
+                <p>Software and IT jobs</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🎨</div>
+                <h3>Design</h3>
+                <p>Creative opportunities</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">📊</div>
+                <h3>Business</h3>
+                <p>Business and finance</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🌍</div>
+                <h3>Remote</h3>
+                <p>Work from anywhere</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- JOBS SECTION -->
+    <section class="jobs-section" id="jobs">
+
+        <div class="section-heading">
+            <p class="tagline">CAREER OPPORTUNITIES</p>
+            <h2>Latest Job Opportunities</h2>
+            <p>Discover your next career opportunity.</p>
+        </div>
+
+        <div class="job-grid" id="jobList">
+
+            <div class="job-card">
+                <span class="job-type">Full Time</span>
+                <h3>Frontend Developer</h3>
+                <p class="company">Digital Solutions</p>
+                <p>📍 Hargeisa, Somalia</p>
+                <p>💻 HTML, CSS, JavaScript</p>
+                <button onclick="applyJob('Frontend Developer')">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="job-card">
+                <span class="job-type">Freelance</span>
+                <h3>Graphic Designer</h3>
+                <p class="company">Creative Media</p>
+                <p>📍 Mogadishu, Somalia</p>
+                <p>🎨 Graphic Design</p>
+                <button onclick="applyJob('Graphic Designer')">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="job-card">
+                <span class="job-type">Remote</span>
+                <h3>Python Developer</h3>
+                <p class="company">Tech Solutions</p>
+                <p>📍 Remote</p>
+                <p>🐍 Python Programming</p>
+                <button onclick="applyJob('Python Developer')">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="job-card">
+                <span class="job-type">Full Time</span>
+                <h3>PHP Developer</h3>
+                <p class="company">Somali Tech</p>
+                <p>📍 Hargeisa, Somalia</p>
+                <p>⚙️ PHP, SQL, JavaScript</p>
+                <button onclick="applyJob('PHP Developer')">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="job-card">
+                <span class="job-type">Part Time</span>
+                <h3>Digital Marketer</h3>
+                <p class="company">Media Agency</p>
+                <p>📍 Mogadishu, Somalia</p>
+                <p>📱 Social Media Marketing</p>
+                <button onclick="applyJob('Digital Marketer')">
+                    Apply Now
+                </button>
+            </div>
+
+            <div class="job-card">
+                <span class="job-type">Remote</span>
+                <h3>Web Designer</h3>
+                <p class="company">Global Web</p>
+                <p>📍 Remote</p>
+                <p>🌐 HTML, CSS, UI Design</p>
+                <button onclick="applyJob('Web Designer')">
+                    Apply Now
+                </button>
+            </div>
+
+        </div>
+
+        <p id="noResults" class="no-results">
+            No jobs found. Try another search.
+        </p>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <div>
+            <p class="tagline">ABOUT OUR PLATFORM</p>
+            <h2>Connecting Talent With Opportunity</h2>
+
+            <p>
+                ShaqoLink is a digital Freelance and Job Marketplace
+                designed to connect job seekers, freelancers and
+                employers across Somalia and beyond.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta">
+
+        <h2>Your Next Opportunity Is Waiting!</h2>
+
+        <p>Start exploring jobs and building your future today.</p>
+
+        <a href="#jobs">Find Your Job</a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <h2>ShaqoLink</h2>
+
+        <p>Connecting Talent With Opportunity.</p>
+
+        <p>Somalia | Somaliland | Worldwide</p>
+
+        <p class="copyright">
+            © 2026 ShaqoLink. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function searchJobs() {
+
+            const input = document
+                .getElementById("searchInput")
+                .value.toLowerCase();
+
+            const jobs = document.querySelectorAll(".job-card");
+
+            let found = 0;
+
+            jobs.forEach(function(job) {
+
+                const text = job.innerText.toLowerCase();
+
+                if (text.includes(input)) {
+                    job.style.display = "block";
+                    found++;
+                } else {
+                    job.style.display = "none";
+                }
+
+            });
+
+            document.getElementById("noResults").style.display =
+                found === 0 ? "block" : "none";
+        }
+
+        document.getElementById("searchInput")
+            .addEventListener("input", searchJobs);
+
+        function applyJob(jobName) {
+
+            alert(
+                "You selected: " + jobName +
+                "\n\nShaqoLink application system is coming soon!"
+            );
+
+        }
+    </script>
+
+</body>
+</html>
